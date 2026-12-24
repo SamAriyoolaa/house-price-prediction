@@ -1,0 +1,28 @@
+{
+  "Linear Regression": {},
+  "Ridge": {
+    "model__alpha": 21.54434690031882
+  },
+  "Lasso": {
+    "model__alpha": 0.0005623413251903491
+  },
+  "Polynomial (degree 2) + Ridge": {
+    "model__alpha": 18.73817422860384
+  },
+  "Random Forest": {
+    "model__min_samples_leaf": 1,
+    "model__max_features": 0.2,
+    "model__max_depth": 20
+  },
+  "XGBoost": {
+    "model__subsample": 0.7,
+    "model__reg_lambda": 5.0,
+    "model__n_estimators": 1500,
+    "model__min_child_weight": 5,
+    "model__max_depth": 3,
+    "model__learning_rate": 0.02,
+    "model__colsample_bytree": 0.3
+  },
+  "Average Ensemble (Ridge, Lasso, RF, XGBoost)": {},
+  "Stacking (Ridge, Lasso, RF, XGBoost -> linear)": {}
+}

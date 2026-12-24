@@ -1,0 +1,714 @@
+{
+  "selected_model": "Ridge",
+  "metadata": {
+    "project": "house-prices",
+    "model_name": "Ridge",
+    "target": "log1p(SalePrice)",
+    "schema": {
+      "numeric": {
+        "LotFrontage": {
+          "min": 21.0,
+          "max": 313.0
+        },
+        "LotArea": {
+          "min": 1300.0,
+          "max": 215245.0
+        },
+        "OverallQual": {
+          "min": 1.0,
+          "max": 10.0
+        },
+        "OverallCond": {
+          "min": 1.0,
+          "max": 9.0
+        },
+        "YearBuilt": {
+          "min": 1872.0,
+          "max": 2010.0
+        },
+        "YearRemodAdd": {
+          "min": 1950.0,
+          "max": 2010.0
+        },
+        "MasVnrArea": {
+          "min": 0.0,
+          "max": 1378.0
+        },
+        "BsmtFinSF1": {
+          "min": 0.0,
+          "max": 2188.0
+        },
+        "BsmtFinSF2": {
+          "min": 0.0,
+          "max": 1127.0
+        },
+        "BsmtUnfSF": {
+          "min": 0.0,
+          "max": 2336.0
+        },
+        "TotalBsmtSF": {
+          "min": 0.0,
+          "max": 3200.0
+        },
+        "1stFlrSF": {
+          "min": 372.0,
+          "max": 3228.0
+        },
+        "2ndFlrSF": {
+          "min": 0.0,
+          "max": 1818.0
+        },
+        "LowQualFinSF": {
+          "min": 0.0,
+          "max": 572.0
+        },
+        "GrLivArea": {
+          "min": 438.0,
+          "max": 3627.0
+        },
+        "BsmtFullBath": {
+          "min": 0.0,
+          "max": 2.0
+        },
+        "BsmtHalfBath": {
+          "min": 0.0,
+          "max": 2.0
+        },
+        "FullBath": {
+          "min": 0.0,
+          "max": 3.0
+        },
+        "HalfBath": {
+          "min": 0.0,
+          "max": 2.0
+        },
+        "BedroomAbvGr": {
+          "min": 0.0,
+          "max": 6.0
+        },
+        "KitchenAbvGr": {
+          "min": 0.0,
+          "max": 3.0
+        },
+        "TotRmsAbvGrd": {
+          "min": 3.0,
+          "max": 12.0
+        },
+        "Fireplaces": {
+          "min": 0.0,
+          "max": 3.0
+        },
+        "GarageYrBlt": {
+          "min": 1900.0,
+          "max": 2010.0
+        },
+        "GarageCars": {
+          "min": 0.0,
+          "max": 4.0
+        },
+        "GarageArea": {
+          "min": 0.0,
+          "max": 1390.0
+        },
+        "WoodDeckSF": {
+          "min": 0.0,
+          "max": 857.0
+        },
+        "OpenPorchSF": {
+          "min": 0.0,
+          "max": 547.0
+        },
+        "EnclosedPorch": {
+          "min": 0.0,
+          "max": 552.0
+        },
+        "3SsnPorch": {
+          "min": 0.0,
+          "max": 508.0
+        },
+        "ScreenPorch": {
+          "min": 0.0,
+          "max": 480.0
+        },
+        "PoolArea": {
+          "min": 0.0,
+          "max": 738.0
+        },
+        "MiscVal": {
+          "min": 0.0,
+          "max": 15500.0
+        },
+        "MoSold": {
+          "min": 1.0,
+          "max": 12.0
+        },
+        "YrSold": {
+          "min": 2006.0,
+          "max": 2010.0
+        }
+      },
+      "categorical": {
+        "MSSubClass": [
+          "120",
+          "160",
+          "180",
+          "190",
+          "20",
+          "30",
+          "40",
+          "45",
+          "50",
+          "60",
+          "70",
+          "75",
+          "80",
+          "85",
+          "90"
+        ],
+        "MSZoning": [
+          "C (all)",
+          "FV",
+          "RH",
+          "RL",
+          "RM"
+        ],
+        "Street": [
+          "Grvl",
+          "Pave"
+        ],
+        "Alley": [
+          "Grvl",
+          "None",
+          "Pave"
+        ],
+        "LotShape": [
+          "IR1",
+          "IR2",
+          "IR3",
+          "Reg"
+        ],
+        "LandContour": [
+          "Bnk",
+          "HLS",
+          "Low",
+          "Lvl"
+        ],
+        "Utilities": [
+          "AllPub",
+          "NoSeWa"
+        ],
+        "LotConfig": [
+          "Corner",
+          "CulDSac",
+          "FR2",
+          "FR3",
+          "Inside"
+        ],
+        "LandSlope": [
+          "Gtl",
+          "Mod",
+          "Sev"
+        ],
+        "Neighborhood": [
+          "Blmngtn",
+          "Blueste",
+          "BrDale",
+          "BrkSide",
+          "ClearCr",
+          "CollgCr",
+          "Crawfor",
+          "Edwards",
+          "Gilbert",
+          "IDOTRR",
+          "MeadowV",
+          "Mitchel",
+          "NAmes",
+          "NPkVill",
+          "NWAmes",
+          "NoRidge",
+          "NridgHt",
+          "OldTown",
+          "SWISU",
+          "Sawyer",
+          "SawyerW",
+          "Somerst",
+          "StoneBr",
+          "Timber",
+          "Veenker"
+        ],
+        "Condition1": [
+          "Artery",
+          "Feedr",
+          "Norm",
+          "PosA",
+          "PosN",
+          "RRAe",
+          "RRAn",
+          "RRNe",
+          "RRNn"
+        ],
+        "Condition2": [
+          "Artery",
+          "Feedr",
+          "Norm",
+          "PosN",
+          "RRAe",
+          "RRAn",
+          "RRNn"
+        ],
+        "BldgType": [
+          "1Fam",
+          "2fmCon",
+          "Duplex",
+          "Twnhs",
+          "TwnhsE"
+        ],
+        "HouseStyle": [
+          "1.5Fin",
+          "1.5Unf",
+          "1Story",
+          "2.5Fin",
+          "2.5Unf",
+          "2Story",
+          "SFoyer",
+          "SLvl"
+        ],
+        "RoofStyle": [
+          "Flat",
+          "Gable",
+          "Gambrel",
+          "Hip",
+          "Mansard",
+          "Shed"
+        ],
+        "RoofMatl": [
+          "CompShg",
+          "Metal",
+          "Roll",
+          "Tar&Grv",
+          "WdShake",
+          "WdShngl"
+        ],
+        "Exterior1st": [
+          "AsbShng",
+          "AsphShn",
+          "BrkComm",
+          "BrkFace",
+          "CBlock",
+          "CemntBd",
+          "HdBoard",
+          "ImStucc",
+          "MetalSd",
+          "Plywood",
+          "Stone",
+          "Stucco",
+          "VinylSd",
+          "Wd Sdng",
+          "WdShing"
+        ],
+        "Exterior2nd": [
+          "AsbShng",
+          "AsphShn",
+          "Brk Cmn",
+          "BrkFace",
+          "CBlock",
+          "CmentBd",
+          "HdBoard",
+          "ImStucc",
+          "MetalSd",
+          "Other",
+          "Plywood",
+          "Stone",
+          "Stucco",
+          "VinylSd",
+          "Wd Sdng",
+          "Wd Shng"
+        ],
+        "MasVnrType": [
+          "BrkCmn",
+          "BrkFace",
+          "None",
+          "Stone"
+        ],
+        "ExterQual": [
+          "Ex",
+          "Fa",
+          "Gd",
+          "TA"
+        ],
+        "ExterCond": [
+          "Ex",
+          "Fa",
+          "Gd",
+          "Po",
+          "TA"
+        ],
+        "Foundation": [
+          "BrkTil",
+          "CBlock",
+          "PConc",
+          "Slab",
+          "Stone",
+          "Wood"
+        ],
+        "BsmtQual": [
+          "Ex",
+          "Fa",
+          "Gd",
+          "None",
+          "TA"
+        ],
+        "BsmtCond": [
+          "Fa",
+          "Gd",
+          "None",
+          "Po",
+          "TA"
+        ],
+        "BsmtExposure": [
+          "Av",
+          "Gd",
+          "Mn",
+          "No",
+          "None"
+        ],
+        "BsmtFinType1": [
+          "ALQ",
+          "BLQ",
+          "GLQ",
+          "LwQ",
+          "None",
+          "Rec",
+          "Unf"
+        ],
+        "BsmtFinType2": [
+          "ALQ",
+          "BLQ",
+          "GLQ",
+          "LwQ",
+          "None",
+          "Rec",
+          "Unf"
+        ],
+        "Heating": [
+          "Floor",
+          "GasA",
+          "GasW",
+          "Grav",
+          "OthW",
+          "Wall"
+        ],
+        "HeatingQC": [
+          "Ex",
+          "Fa",
+          "Gd",
+          "Po",
+          "TA"
+        ],
+        "CentralAir": [
+          "N",
+          "Y"
+        ],
+        "Electrical": [
+          "FuseA",
+          "FuseF",
+          "FuseP",
+          "SBrkr"
+        ],
+        "KitchenQual": [
+          "Ex",
+          "Fa",
+          "Gd",
+          "TA"
+        ],
+        "Functional": [
+          "Maj1",
+          "Maj2",
+          "Min1",
+          "Min2",
+          "Mod",
+          "Sev",
+          "Typ"
+        ],
+        "FireplaceQu": [
+          "Ex",
+          "Fa",
+          "Gd",
+          "None",
+          "Po",
+          "TA"
+        ],
+        "GarageType": [
+          "2Types",
+          "Attchd",
+          "Basment",
+          "BuiltIn",
+          "CarPort",
+          "Detchd",
+          "None"
+        ],
+        "GarageFinish": [
+          "Fin",
+          "None",
+          "RFn",
+          "Unf"
+        ],
+        "GarageQual": [
+          "Ex",
+          "Fa",
+          "Gd",
+          "None",
+          "Po",
+          "TA"
+        ],
+        "GarageCond": [
+          "Ex",
+          "Fa",
+          "Gd",
+          "None",
+          "Po",
+          "TA"
+        ],
+        "PavedDrive": [
+          "N",
+          "P",
+          "Y"
+        ],
+        "PoolQC": [
+          "Ex",
+          "Fa",
+          "Gd",
+          "None"
+        ],
+        "Fence": [
+          "GdPrv",
+          "GdWo",
+          "MnPrv",
+          "MnWw",
+          "None"
+        ],
+        "MiscFeature": [
+          "Gar2",
+          "None",
+          "Othr",
+          "Shed",
+          "TenC"
+        ],
+        "SaleType": [
+          "COD",
+          "CWD",
+          "Con",
+          "ConLD",
+          "ConLI",
+          "ConLw",
+          "New",
+          "Oth",
+          "WD"
+        ],
+        "SaleCondition": [
+          "Abnorml",
+          "AdjLand",
+          "Alloca",
+          "Family",
+          "Normal",
+          "Partial"
+        ]
+      },
+      "required": [
+        "GrLivArea",
+        "OverallQual",
+        "Neighborhood",
+        "YearBuilt",
+        "YrSold"
+      ]
+    },
+    "test_metrics": {
+      "rmse_log": 0.11898046308951538,
+      "r2_log": 0.9103679407836018,
+      "rmse_usd": 18473.948275925548,
+      "mae_usd": 13067.324417209735,
+      "mape": 0.08222690421463828,
+      "r2_usd": 0.9349734065838373
+    },
+    "cv_rmse_log_mean": 0.1093719414064179,
+    "trained_at": "2026-11-29T19:59:59+00:00",
+    "random_state": 42,
+    "n_train": 1164,
+    "n_test": 292,
+    "quick_mode": false,
+    "versions": {
+      "python": "3.13.18",
+      "scikit-learn": "1.9.1"
+    }
+  },
+  "learning_curves": {
+    "Linear Regression": {
+      "train_size": [
+        139,
+        297,
+        456,
+        614,
+        772,
+        931
+      ],
+      "train_rmse": [
+        0.0886,
+        0.0781,
+        0.0877,
+        0.0898,
+        0.0918,
+        0.0907
+      ],
+      "train_std": [
+        0.0193,
+        0.0093,
+        0.0075,
+        0.0045,
+        0.0034,
+        0.0028
+      ],
+      "val_rmse": [
+        0.3099,
+        0.1516,
+        0.1329,
+        0.1271,
+        0.1216,
+        0.1161
+      ],
+      "val_std": [
+        0.1014,
+        0.0045,
+        0.0109,
+        0.013,
+        0.012,
+        0.0117
+      ]
+    },
+    "Ridge": {
+      "train_size": [
+        139,
+        297,
+        456,
+        614,
+        772,
+        931
+      ],
+      "train_rmse": [
+        0.0851,
+        0.0894,
+        0.0949,
+        0.0971,
+        0.0979,
+        0.0959
+      ],
+      "train_std": [
+        0.0079,
+        0.008,
+        0.0063,
+        0.0043,
+        0.0034,
+        0.0029
+      ],
+      "val_rmse": [
+        0.1428,
+        0.1214,
+        0.1152,
+        0.1128,
+        0.1111,
+        0.1094
+      ],
+      "val_std": [
+        0.0171,
+        0.0092,
+        0.0097,
+        0.0116,
+        0.0112,
+        0.0115
+      ]
+    },
+    "XGBoost": {
+      "train_size": [
+        139,
+        297,
+        456,
+        614,
+        772,
+        931
+      ],
+      "train_rmse": [
+        0.0297,
+        0.0345,
+        0.0438,
+        0.0512,
+        0.0551,
+        0.0571
+      ],
+      "train_std": [
+        0.0071,
+        0.0033,
+        0.0031,
+        0.002,
+        0.0019,
+        0.0016
+      ],
+      "val_rmse": [
+        0.1403,
+        0.1281,
+        0.119,
+        0.1149,
+        0.114,
+        0.1127
+      ],
+      "val_std": [
+        0.0113,
+        0.0114,
+        0.0109,
+        0.0112,
+        0.0114,
+        0.0116
+      ]
+    },
+    "Polynomial (degree 2) + Ridge": {
+      "train_size": [
+        139,
+        297,
+        456,
+        614,
+        772,
+        931
+      ],
+      "train_rmse": [
+        0.0722,
+        0.0802,
+        0.0878,
+        0.0903,
+        0.0912,
+        0.0904
+      ],
+      "train_std": [
+        0.0069,
+        0.0076,
+        0.0065,
+        0.0039,
+        0.0033,
+        0.0028
+      ],
+      "val_rmse": [
+        0.1459,
+        0.1237,
+        0.1162,
+        0.1119,
+        0.1098,
+        0.1081
+      ],
+      "val_std": [
+        0.0042,
+        0.0085,
+        0.0083,
+        0.0106,
+        0.01,
+        0.0106
+      ]
+    }
+  }
+}
